@@ -2,6 +2,7 @@
 
 
 ## Falcon assembly 1
+
 `[General]
 # list of files of the initial subread fasta files
 input_fofn = input.fofn

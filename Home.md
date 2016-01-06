@@ -2,17 +2,14 @@
 
 
 ## Falcon assembly 1
-
-`[General]
+```
+[General]
 # list of files of the initial subread fasta files
 input_fofn = input.fofn
-
 input_type = raw
 #input_type = preads
-
 # The length cutoff used for seed reads used for initial mapping
 length_cutoff = 4000
-
 # The length cutoff used for seed reads usef for pre-assembly
 length_cutoff_pr = 4000
 
@@ -43,4 +40,5 @@ ovlp_DBsplit_option = -x500 -s50
 falcon_sense_option = --output_multi --min_idt 0.70 --min_cov 3 --local_match_count_threshold 2 --max_n_read 200 --n_core 6
 
 # overlap filtering options
-overlap_filtering_setting = --max_diff 100 --max_cov 100 --min_cov 1 --bestn 10 --n_core 24`
+overlap_filtering_setting = --max_diff 100 --max_cov 100 --min_cov 1 --bestn 10 --n_core 24
+```

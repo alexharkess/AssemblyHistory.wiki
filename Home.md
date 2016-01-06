@@ -1,5 +1,7 @@
 # Dogwood (_Cornus florida_) assembly
 
+Genome size : ~1.5Gb haploid
+Repeat content: 
 
 ## Falcon assembly 1
 ```

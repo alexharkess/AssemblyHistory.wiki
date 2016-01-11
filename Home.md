@@ -49,3 +49,11 @@ overlap_filtering_setting = --max_diff 100 --max_cov 100 --min_cov 1 --bestn 10 
 Assembly:
 
 ```
+Total length of sequence:	811639125 bp
+Total number of sequences:	25250
+N25 stats:			25% of total sequence length is contained in the 1398 sequences >= 103606 bp
+N50 stats:			50% of total sequence length is contained in the 3979 sequences >= 61548 bp
+N75 stats:			75% of total sequence length is contained in the 8561 sequences >= 31652 bp
+Total GC count:			289444955 bp
+GC %:
+```

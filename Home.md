@@ -45,3 +45,7 @@ falcon_sense_option = --output_multi --min_idt 0.70 --min_cov 3 --local_match_co
 # overlap filtering options
 overlap_filtering_setting = --max_diff 100 --max_cov 100 --min_cov 1 --bestn 10 --n_core 24
 ```
+
+Assembly:
+
+```
